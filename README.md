@@ -1,55 +1,153 @@
-# Fresh Cart
+# 🛒 Fresh Cart
+
+A modern, full-featured e-commerce web application built with **React** and **Vite**. Fresh Cart allows users to register, log in, browse products by brand, manage their cart, place orders, and add new products — all through a clean, responsive UI.
+
+---
+
+## 📋 Table of Contents
+
+- [Overview](#overview)
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [Technologies Used](#technologies-used)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [License](#license)
+
+---
 
 ## Overview
-Fresh_Cart is a modern e-commerce application built using React and Vite. This project allows users to browse products, add items to their cart, and manage their shopping experience seamlessly. The application utilizes various libraries and technologies to enhance functionality and user experience.
+
+Fresh Cart is a single-page e-commerce application that connects to a live REST API to fetch products, manage user sessions, and handle orders. It demonstrates real-world React patterns including protected routes, form validation, API integration, and state management.
+
+### What This Project Is
+
+- ✅ A fully functional e-commerce SPA built with React + Vite
+- ✅ Demonstrates real-world API integration with Axios
+- ✅ Form validation with Formik and Yup
+- ✅ Protected routes with user authentication
+- ✅ Responsive design with Bootstrap
+
+---
+
+## Screenshots
+
+### Login
+![Login Page](./Template/login.png)
+
+### Register
+![Register Page](./Template/register.png)
+
+### Products
+![Products Page](./Template/products.png)
+
+### Brands
+![Brands Page](./Template/brands.png)
+
+### Orders
+![Orders Page](./Template/orders.png)
+
+### Add Product
+![Add Product Page](./Template/add-product.png)
+
+---
+
+## Features
+
+| Feature | Description |
+|---|---|
+| **User Authentication** | Register and login with email and password |
+| **Form Validation** | Real-time validation using Formik and Yup |
+| **Product Browsing** | Browse products with category, price, and rating info |
+| **Brand Directory** | View all available brands with logos |
+| **Cart Management** | Add products to cart and manage items |
+| **Order History** | View all past orders with date and order ID |
+| **Add Product** | Submit new products via a dedicated form |
+| **Responsive Design** | Works seamlessly on desktop and mobile |
+| **Loading States** | Spinners displayed during API calls |
+
+---
 
 ## Technologies Used
-- **React**: A JavaScript library for building user interfaces.
-- **Vite**: A fast build tool that provides a great development experience.
-- **Axios**: A promise-based HTTP client for making API requests.
-- **React Router DOM**: For routing and navigation within the application.
-- **Font Awesome**: For adding icons to the UI.
-- **Bootstrap**: For styling and responsive design.
-- **React Loader Spinner**: For showing loading spinners during data fetching.
-- **Formik**: For managing form state and validation.
-- **Yup**: For schema validation.
 
-## Installation
+| Technology | Purpose |
+|---|---|
+| **React 18** | UI component library |
+| **Vite** | Fast build tool and dev server |
+| **Axios** | HTTP client for REST API calls |
+| **React Router DOM** | Client-side routing and navigation |
+| **Formik** | Form state management |
+| **Yup** | Schema-based form validation |
+| **Bootstrap** | Responsive styling framework |
+| **Font Awesome** | Icon library |
+| **React Loader Spinner** | Loading indicators during data fetching |
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- **Node.js** v18 or higher
+- **npm** v9 or higher
+
+### Installation
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/e-shop.git
+   git clone https://github.com/Naruto109k/Fresh-Cart.git
+   cd Fresh-Cart
+   ```
 
-## Navigate to the project directory:
-cd- e-commerce
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-## start the development server:
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
 
-npm run dev
+4. **Open your browser and navigate to:**
+   ```
+   http://localhost:5173
+   ```
 
-## Open your browser and navigate to:
+### Build for Production
 
-http://localhost:5174
+```bash
+npm run build
+```
 
-## Features
-Browse products from various brands.
-Add items to the cart.
-View cart contents with the ability to remove items.
-Responsive design for optimal viewing on all devices.
-User authentication (if applicable).
+---
 
+## Project Structure
 
+```
+Fresh-Cart/
+│
+├── public/                  # Static assets
+├── src/
+│   ├── components/          # Reusable UI components
+│   ├── pages/               # Page-level components (Login, Register, Home, etc.)
+│   ├── context/             # React context providers
+│   ├── hooks/               # Custom React hooks
+│   └── main.jsx             # App entry point
+│
+├── Template/                # Design templates and assets
+├── index.html               # HTML entry point
+├── vite.config.js           # Vite configuration
+├── eslint.config.js         # ESLint configuration
+└── package.json             # Project dependencies
+```
+
+---
 
 ## License
-This project is licensed under the MIT License - see the LICENSE file for details.
 
-## Contributing
-Contributions are welcome! If you have suggestions or improvements, feel free to fork the repository and submit a pull request.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
+---
 
-
-
-
-### Customization
-- Replace `https://github.com/yourusername/e-shop.git` with the actual URL of your GitHub repository.
-- You can add any additional sections or features specific to your application as needed.
+*Built with ❤️ by [Nour Yehia](https://github.com/Naruto109k)*
